@@ -1,8 +1,3 @@
-"""
-Pipeline A: Demo Call -> Preliminary Agent
-Processes demo call transcripts and generates initial (v1) agent configurations.
-"""
-
 import json
 import sys
 import os

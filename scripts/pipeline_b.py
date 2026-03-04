@@ -1,8 +1,3 @@
-"""
-Pipeline B: Onboarding Call -> Agent Modification
-Processes onboarding call transcripts and updates existing agent configurations.
-"""
-
 import json
 import sys
 import os

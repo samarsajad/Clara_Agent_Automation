@@ -1,9 +1,4 @@
-"""
-HTTP API Server
-Provides REST endpoints for n8n webhook integration.
-Run locally for testing or development.
-Zero-cost: Uses Python's built-in http.server.
-"""
+
 
 import json
 import sys

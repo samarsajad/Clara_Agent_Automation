@@ -1,8 +1,4 @@
-"""
-Batch Processor
-Runs both Pipeline A and Pipeline B end-to-end on the full dataset.
-Generates summary metrics and reports.
-"""
+
 
 import json
 import sys

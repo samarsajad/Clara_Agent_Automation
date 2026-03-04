@@ -1,9 +1,4 @@
-"""
-Transcript Extraction Module
-Extracts structured account data from demo and onboarding call transcripts.
-Supports both rule-based extraction and optional local LLM (Ollama) extraction.
-Zero-cost compliant.
-"""
+
 
 import re
 import json

@@ -1,6 +1,4 @@
-"""
-Clara AI Automation Pipeline - Scripts Package
-"""
+
 
 from .extractor import TranscriptExtractor, extract_transcript
 from .prompt_generator import RetellAgentGenerator, generate_agent_from_memo  

@@ -1,9 +1,3 @@
-"""
-Versioning and Diff Module
-Handles updates from onboarding calls and generates changelogs.
-Produces v2 configurations with clear change tracking.
-"""
-
 import json
 import hashlib
 from datetime import datetime
@@ -12,10 +6,7 @@ from pathlib import Path
 from copy import deepcopy
 
 class VersionManager:
-    """
-    Manages versioning of account memos and agent configurations.
-    Tracks changes between versions and generates changelogs.
-    """
+    
     
     def __init__(self, outputs_dir: str = "./outputs/accounts"):
         self.outputs_dir = Path(outputs_dir)

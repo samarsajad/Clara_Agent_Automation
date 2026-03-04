@@ -1,9 +1,3 @@
-"""
-Retell Agent Prompt Generator
-Generates agent configurations from extracted account memos.
-Follows prompt hygiene requirements for call handling flows.
-"""
-
 import json
 from datetime import datetime
 from typing import Dict, Any, Optional

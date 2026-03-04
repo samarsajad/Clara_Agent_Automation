@@ -1,4 +1,4 @@
-"""Fix Summit HVAC v2 generation."""
+
 import json
 from pathlib import Path
 import sys

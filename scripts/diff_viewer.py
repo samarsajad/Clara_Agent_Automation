@@ -1,8 +1,4 @@
-"""
-Diff Viewer
-Displays side-by-side comparison of v1 vs v2 for accounts.
-Generates HTML report for visual inspection.
-"""
+
 
 import json
 import sys
