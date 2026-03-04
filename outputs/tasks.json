@@ -1,0 +1,1053 @@
+{
+  "tasks": [
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_1",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:09:37.962702Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Maintenance Contracts And Some Light Plumbing",
+          "Installation",
+          "Hvac",
+          "Plumbing",
+          "Commercial",
+          "Does Summit Hvac",
+          "Cooling",
+          "That Service",
+          "Ductwork",
+          "Residential",
+          "Ac",
+          "Heating",
+          "Maintenance",
+          "Repair",
+          "Air Conditioning"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_2",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:09:37.969127Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Commercial",
+          "Hvac",
+          "Ventilation",
+          "Cooling",
+          "Residential",
+          "Ac",
+          "Heating",
+          "Air Conditioning"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_3",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:09:37.975850Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Commercial",
+          "Hvac",
+          "Refrigeration",
+          "For Our Contrac",
+          "Residential",
+          "Ac",
+          "Hvac And Refrigeration"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_servicesex_7d387a_agent_setup_4",
+      "account_id": "acc_servicesex_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for services exactly",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:09:37.982801Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "services exactly",
+        "services": [
+          "Or Air Quality Service",
+          "Free Estimates For New Installation",
+          "Electrical",
+          "Exac",
+          "Installation",
+          "Indoor Air Quality",
+          "Ac",
+          "Heating",
+          "Maintenance",
+          "Repair",
+          "Air Conditioning"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_5",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:09:37.989747Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "And Repair",
+          "Electrical",
+          "Installation",
+          "Hvac",
+          "Plumbing",
+          "Home Contrac",
+          "Ac",
+          "That But Only Replac",
+          "Free Diagnostic Visits For Hvac",
+          "Repair"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_6",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:11:52.996109Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Cooling",
+          "That Service",
+          "Maintenance",
+          "Residential",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Heating",
+          "Repair",
+          "Installation",
+          "Commercial",
+          "Ductwork",
+          "Air Conditioning",
+          "Hvac",
+          "Does Summit Hvac",
+          "Ac",
+          "Plumbing"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_7",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:11:53.002481Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Cooling",
+          "Ventilation",
+          "Residential",
+          "Heating",
+          "Commercial",
+          "Air Conditioning",
+          "Hvac",
+          "Ac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_8",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:11:53.010764Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "For Our Contrac",
+          "Residential",
+          "Hvac And Refrigeration",
+          "Refrigeration",
+          "Commercial",
+          "Hvac",
+          "Ac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_9",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:11:53.019089Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Free Estimates For New Installation",
+          "Indoor Air Quality",
+          "Maintenance",
+          "Or Air Quality Service",
+          "Heating",
+          "Electrical",
+          "Repair",
+          "Installation",
+          "Air Conditioning",
+          "Exac",
+          "Ac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_10",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T17:11:53.026464Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "And Repair",
+          "That But Only Replac",
+          "Free Diagnostic Visits For Hvac",
+          "Home Contrac",
+          "Repair",
+          "Electrical",
+          "Installation",
+          "Hvac",
+          "Ac",
+          "Plumbing"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_11",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:00:02.779630Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Plumbing",
+          "Hvac",
+          "Does Summit Hvac",
+          "That Service",
+          "Cooling",
+          "Repair",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Installation",
+          "Ac",
+          "Residential",
+          "Ductwork",
+          "Maintenance",
+          "Air Conditioning",
+          "Commercial",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_12",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:00:02.788765Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Ventilation",
+          "Hvac",
+          "Cooling",
+          "Ac",
+          "Residential",
+          "Air Conditioning",
+          "Commercial",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_13",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:00:02.796988Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Hvac",
+          "For Our Contrac",
+          "Refrigeration",
+          "Ac",
+          "Residential",
+          "Hvac And Refrigeration",
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_14",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:00:02.805072Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Repair",
+          "Installation",
+          "Exac",
+          "Free Estimates For New Installation",
+          "Ac",
+          "Indoor Air Quality",
+          "Maintenance",
+          "Or Air Quality Service",
+          "Air Conditioning",
+          "Electrical",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_15",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:00:02.814733Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "Plumbing",
+          "Hvac",
+          "Repair",
+          "Installation",
+          "Ac",
+          "Home Contrac",
+          "That But Only Replac",
+          "Free Diagnostic Visits For Hvac",
+          "Electrical",
+          "And Repair"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_16",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:04:57.226382Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Ductwork",
+          "Does Summit Hvac",
+          "Heating",
+          "Repair",
+          "Installation",
+          "Residential",
+          "Hvac",
+          "Maintenance",
+          "Plumbing",
+          "That Service",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Ac",
+          "Air Conditioning",
+          "Cooling",
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_17",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:04:57.233214Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Heating",
+          "Residential",
+          "Hvac",
+          "Ventilation",
+          "Ac",
+          "Air Conditioning",
+          "Cooling",
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_18",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:04:57.239986Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Refrigeration",
+          "Residential",
+          "Hvac",
+          "Hvac And Refrigeration",
+          "For Our Contrac",
+          "Ac",
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_19",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:04:57.246349Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Electrical",
+          "Or Air Quality Service",
+          "Heating",
+          "Repair",
+          "Indoor Air Quality",
+          "Installation",
+          "Exac",
+          "Free Estimates For New Installation",
+          "Ac",
+          "Air Conditioning",
+          "Maintenance"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_20",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:04:57.252792Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "Electrical",
+          "Free Diagnostic Visits For Hvac",
+          "Home Contrac",
+          "And Repair",
+          "Installation",
+          "Hvac",
+          "That But Only Replac",
+          "Plumbing",
+          "Ac",
+          "Repair"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_21",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:09:16.249374Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Heating",
+          "Cooling",
+          "Repair",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Ac",
+          "Plumbing",
+          "Maintenance",
+          "Does Summit Hvac",
+          "Installation",
+          "Residential",
+          "Commercial",
+          "Hvac",
+          "Air Conditioning",
+          "That Service",
+          "Ductwork"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_22",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:09:16.259015Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Heating",
+          "Cooling",
+          "Ac",
+          "Ventilation",
+          "Residential",
+          "Commercial",
+          "Hvac",
+          "Air Conditioning"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_23",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:09:16.267089Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Refrigeration",
+          "Hvac And Refrigeration",
+          "Ac",
+          "Commercial",
+          "Residential",
+          "For Our Contrac",
+          "Hvac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_24",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:09:16.274899Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Heating",
+          "Repair",
+          "Exac",
+          "Or Air Quality Service",
+          "Ac",
+          "Free Estimates For New Installation",
+          "Maintenance",
+          "Electrical",
+          "Indoor Air Quality",
+          "Installation",
+          "Air Conditioning"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_25",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:09:16.284082Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "Repair",
+          "That But Only Replac",
+          "Ac",
+          "Plumbing",
+          "Electrical",
+          "Installation",
+          "Free Diagnostic Visits For Hvac",
+          "Home Contrac",
+          "Hvac",
+          "And Repair"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_26",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:12:36.422281Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Hvac",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Air Conditioning",
+          "Ac",
+          "Commercial",
+          "Does Summit Hvac",
+          "Plumbing",
+          "Cooling",
+          "Installation",
+          "Residential",
+          "That Service",
+          "Repair",
+          "Maintenance",
+          "Ductwork",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_27",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:12:36.429184Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Hvac",
+          "Air Conditioning",
+          "Ac",
+          "Commercial",
+          "Cooling",
+          "Residential",
+          "Ventilation",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_28",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:12:36.436446Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Hvac",
+          "Refrigeration",
+          "For Our Contrac",
+          "Ac",
+          "Commercial",
+          "Residential",
+          "Hvac And Refrigeration"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_29",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:12:36.443543Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Air Conditioning",
+          "Or Air Quality Service",
+          "Ac",
+          "Free Estimates For New Installation",
+          "Exac",
+          "Electrical",
+          "Installation",
+          "Repair",
+          "Maintenance",
+          "Indoor Air Quality",
+          "Heating"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_30",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:12:36.451235Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "Hvac",
+          "And Repair",
+          "Ac",
+          "Plumbing",
+          "Home Contrac",
+          "Electrical",
+          "Installation",
+          "That But Only Replac",
+          "Free Diagnostic Visits For Hvac",
+          "Repair"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_31",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:50:55.184657Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Maintenance Contracts And Some Light Plumbing",
+          "Heating",
+          "Cooling",
+          "That Service",
+          "Air Conditioning",
+          "Maintenance",
+          "Hvac",
+          "Commercial",
+          "Installation",
+          "Plumbing",
+          "Repair",
+          "Residential",
+          "Ac",
+          "Does Summit Hvac",
+          "Ductwork"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_32",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:50:55.211390Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Heating",
+          "Cooling",
+          "Air Conditioning",
+          "Hvac",
+          "Commercial",
+          "Residential",
+          "Ac",
+          "Ventilation"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_33",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:50:55.248076Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Refrigeration",
+          "Commercial",
+          "Hvac",
+          "For Our Contrac",
+          "Hvac And Refrigeration",
+          "Residential",
+          "Ac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_34",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:50:55.275736Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Heating",
+          "Air Conditioning",
+          "Maintenance",
+          "Electrical",
+          "Or Air Quality Service",
+          "Indoor Air Quality",
+          "Installation",
+          "Repair",
+          "Free Estimates For New Installation",
+          "Ac",
+          "Exac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_35",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:50:55.334840Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "That But Only Replac",
+          "Electrical",
+          "And Repair",
+          "Hvac",
+          "Home Contrac",
+          "Installation",
+          "Plumbing",
+          "Repair",
+          "Free Diagnostic Visits For Hvac",
+          "Ac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_36",
+      "account_id": "acc_summithvac_2e344a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Summit HVAC Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:56:57.998870Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "01_summit_hvac_demo.txt",
+        "company_name": "Summit HVAC Services",
+        "services": [
+          "Residential",
+          "Ac",
+          "Plumbing",
+          "Air Conditioning",
+          "Commercial",
+          "Maintenance Contracts And Some Light Plumbing",
+          "Repair",
+          "Does Summit Hvac",
+          "That Service",
+          "Maintenance",
+          "Ductwork",
+          "Installation",
+          "Heating",
+          "Cooling",
+          "Hvac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_37",
+      "account_id": "acc_comfortzon_69f605",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Comfort Zone Heating & Cooling LLC",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:56:58.022020Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "02_comfort_zone_demo.txt",
+        "company_name": "Comfort Zone Heating & Cooling LLC",
+        "services": [
+          "Residential",
+          "Ac",
+          "Air Conditioning",
+          "Commercial",
+          "Ventilation",
+          "Heating",
+          "Cooling",
+          "Hvac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_38",
+      "account_id": "acc_proairmech_003c9f",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for ProAir Mechanical Services Inc",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:56:58.039751Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "03_proair_mechanical_demo.txt",
+        "company_name": "ProAir Mechanical Services Inc",
+        "services": [
+          "Residential",
+          "Ac",
+          "Refrigeration",
+          "Commercial",
+          "Hvac And Refrigeration",
+          "Hvac",
+          "For Our Contrac"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_39",
+      "account_id": "acc_arcticbree_7d387a",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Arctic Breeze AC & Heating",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:56:58.060116Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "04_arctic_breeze_demo.txt",
+        "company_name": "Arctic Breeze AC & Heating",
+        "services": [
+          "Free Estimates For New Installation",
+          "Ac",
+          "Air Conditioning",
+          "Repair",
+          "Exac",
+          "Or Air Quality Service",
+          "Maintenance",
+          "Installation",
+          "Indoor Air Quality",
+          "Heating",
+          "Electrical"
+        ]
+      }
+    },
+    {
+      "task_id": "task_acc_reliableho_44f660_agent_setup_40",
+      "account_id": "acc_reliableho_44f660",
+      "task_type": "agent_setup",
+      "description": "Review and deploy v1 agent for Reliable Home Services",
+      "status": "ready_for_review",
+      "created_at": "2026-03-04T18:56:58.080382Z",
+      "metadata": {
+        "version": "v1",
+        "source": "demo_call",
+        "source_file": "05_reliable_home_demo.txt",
+        "company_name": "Reliable Home Services",
+        "services": [
+          "Free Diagnostic Visits For Hvac",
+          "Ac",
+          "Hvac",
+          "Repair",
+          "And Repair",
+          "That But Only Replac",
+          "Installation",
+          "Plumbing",
+          "Electrical",
+          "Home Contrac"
+        ]
+      }
+    }
+  ],
+  "last_updated": "2026-03-04T18:56:58.080601Z"
+}

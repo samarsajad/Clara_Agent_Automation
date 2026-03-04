@@ -1,0 +1,8 @@
+{
+  "01_summit_hvac_onboarding.txt": null,
+  "02_comfort_zone_onboarding.txt": null,
+  "03_proair_mechanical_onboarding.txt": null,
+  "04_arctic_breeze_onboarding.txt": null,
+  "05_reliable_home_onboarding.txt": null,
+  "_note": "Account IDs will be automatically matched based on company name extraction. If auto-matching fails, add explicit mappings here like: 'filename.txt': 'acc_company_abc123'"
+}

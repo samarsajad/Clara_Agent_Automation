@@ -1,0 +1,61 @@
+ONBOARDING CALL TRANSCRIPT - Reliable Home Services
+
+Date: 2026-02-26
+Duration: 35 minutes
+Participants: Clara Onboarding Specialist (OS), Dave Thompson - General Manager (DT)
+
+---
+
+OS: Dave, thanks for meeting for onboarding. You have quite a few services, so let's make sure we capture everything correctly.
+
+DT: Yes, let's do this right. We want the agent to handle all three service types well.
+
+OS: Absolutely. Let's start with hours - 8 AM to 6 PM Eastern weekdays, Saturdays 9 to 3, Sundays closed?
+
+DT: Mostly right, but we're extending Friday hours. Fridays will now be 8 AM to 8 PM. People like to call on Friday evenings about weekend projects.
+
+OS: Friday extended to 8 PM, got it. Emergency routing - still 404-555-0288?
+
+DT: That's the main line. But I want to add tiered routing by service type. For HVAC emergencies, press 1. Plumbing emergencies, press 2. Electrical emergencies, press 3. The agent should tell callers which option to choose when transferring.
+
+OS: So a menu system on the emergency line? The agent should guide them to the right option?
+
+DT: Exactly. Say something like "I'm transferring you to our emergency line. When prompted, press 2 for plumbing emergencies."
+
+OS: That's helpful context. Emergency definitions - do they differ by service type?
+
+DT: Yes, let me break it down:
+- HVAC: No heat, no AC, gas leaks
+- Plumbing: Active flooding, sewage backup, no hot water, burst pipes, gas smell from water heater  
+- Electrical: Sparking outlets, burning smell, partial power loss, exposed wires
+
+OS: Got all of those. Any changes to services offered?
+
+DT: Adding one thing - we now do emergency generator installation and service. Big demand for that since the last big storm.
+
+OS: Generator services added. What about the restriction on new construction?
+
+DT: Still true for major builds, but we can do small additions and room conversions. Like if someone converts a garage to living space and needs HVAC and electrical added, we can handle that. Just no ground-up construction.
+
+OS: Clarified - small additions and conversions okay, no ground-up construction. Any new constraints?
+
+DT: Yes - important one. For electrical work, we can't touch the main panel on homes built before 1970 without an inspection first. Old wiring can be dangerous. The agent should note if someone mentions an older home and electrical main panel work.
+
+OS: Safety constraint for pre-1970 electrical panels, noted. Anything else?
+
+DT: Membership program update. We have a maintenance membership - $199 per year, covers annual HVAC tune-up and plumbing inspection, plus 15% off all repairs. The agent can mention this if someone asks about discounts or maintenance.
+
+OS: Membership program details added. Any integration updates?
+
+DT: Nope, still ServiceTitan. But make absolutely sure the agent never mentions ServiceTitan or any of our internal systems to customers. Say "our scheduling system" if you need to reference anything.
+
+OS: Understood - generic references only, no system names. Callback timeframes?
+
+DT: Keep it at 20 minutes for emergencies. For non-emergencies, instead of next business day, let's say within 4 business hours during operating hours. We're usually faster than next day.
+
+OS: Updated callback timeframe for non-emergencies. I think we have a comprehensive v2 ready, Dave.
+
+DT: This is going to make a huge difference for our call handling. Thanks!
+
+---
+END OF TRANSCRIPT

@@ -1,0 +1,75 @@
+{
+  "account_id": "acc_arcticbree_7d387a",
+  "company_name": "Arctic Breeze AC & Heating",
+  "extraction_timestamp": "2026-03-04T18:56:58.483056Z",
+  "source_hash": "7d387a4aa1ab6b1ea328be06edbe3766",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": null,
+    "end": null,
+    "timezone": "EST"
+  },
+  "office_address": "1567 Biscayne Boulevard, Miami, FL 33132",
+  "services_supported": [
+    "Free Estimates For New Installation",
+    "Ac",
+    "Air Conditioning",
+    "Repair",
+    "Exac",
+    "Or Air Quality Service",
+    "Maintenance",
+    "Installation",
+    "Indoor Air Quality",
+    "Heating",
+    "Electrical",
+    "W Ac",
+    "W Units Are Not Service"
+  ],
+  "emergency_definition": [
+    "No Ac",
+    "Flooding",
+    "No Heat (Winter)",
+    "No Cooling (Summer)",
+    "Gas Leak",
+    "Water Leak",
+    "Carbon Monoxide Alert"
+  ],
+  "emergency_routing_rules": {
+    "contacts": [],
+    "order": "sequential",
+    "fallback": "voicemail_with_callback"
+  },
+  "non_emergency_routing_rules": {
+    "action": "schedule_callback",
+    "message": "I'll make sure someone from our team calls you back during business hours."
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "failure_message": "I apologize, but I'm unable to reach anyone at the moment. Let me take your information and ensure someone calls you back as soon as possible.",
+    "transfer_to": []
+  },
+  "integration_constraints": [
+    "Do not answer in 30 seconds, try once more",
+    "Do not need their life story - just enough to know what we're walking into",
+    "Do not book anything directly in it - just collect info",
+    "Do not promise anything for repairs",
+    "Do not service window units",
+    "Do not decline outright - just say we'll need to assess first and may recommend replacement depending on what we find"
+  ],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Emergency contact numbers not provided",
+    "Office address not provided",
+    "Business hours start time not specified"
+  ],
+  "notes": ""
+}

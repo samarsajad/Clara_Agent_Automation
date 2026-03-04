@@ -1,0 +1,50 @@
+DEMO CALL TRANSCRIPT - ProAir Mechanical Services
+
+Date: 2026-02-17
+Duration: 15 minutes
+Participants: Clara Sales Rep (SR), Mike Rodriguez - Owner (MR)
+
+---
+
+SR: Mike, thanks for your time. Tell me about ProAir Mechanical.
+
+MR: Absolutely. We're ProAir Mechanical Services Inc. Based in Phoenix, Arizona. We handle HVAC and refrigeration for commercial clients - restaurants, warehouses, office buildings.
+
+SR: Commercial-only then?
+
+MR: That's right. No residential work. Strictly commercial HVAC and refrigeration systems.
+
+SR: What are your hours?
+
+MR: Office is open 6 AM to 4 PM Monday through Friday, Arizona time. We have 24/7 emergency service for our contract customers though.
+
+SR: Your address?
+
+MR: 8901 East Camelback Road, Suite 200, Phoenix, AZ 85016.
+
+SR: What constitutes an emergency for your commercial clients?
+
+MR: Walk-in cooler or freezer failures - that's huge for restaurants. Complete AC failures in occupied buildings. Anything that stops their business operations basically.
+
+SR: Emergency routing?
+
+MR: We have a dispatch supervisor on call. The number is 602-555-0234. They should be able to answer within 30 seconds most times. If not, get all the info - especially the business name and what equipment is down - and we'll dispatch within an hour.
+
+SR: After-hours non-emergencies?
+
+MR: Schedule a callback. Get their info and we'll reach out next business day. But honestly, most calls we get after hours are emergencies.
+
+SR: Any systems to know about?
+
+MR: We use FieldEdge for dispatch. Don't interact with it directly. Also, we have some customers on ServiceTrade - never create new jobs in ServiceTrade for sprinkler systems. We don't handle fire suppression, that's a different contractor.
+
+SR: Anything else?
+
+MR: Yeah - if anyone asks about pricing for emergency service, there's a $150 emergency dispatch fee, but the agent shouldn't quote that. Just say we'll discuss pricing when we dispatch.
+
+SR: Got it. We'll have a draft agent ready for you soon.
+
+MR: Perfect.
+
+---
+END OF TRANSCRIPT

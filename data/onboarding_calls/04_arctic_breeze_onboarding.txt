@@ -1,0 +1,50 @@
+ONBOARDING CALL TRANSCRIPT - Arctic Breeze AC & Heating
+
+Date: 2026-02-25
+Duration: 28 minutes
+Participants: Clara Onboarding Specialist (OS), Jennifer Walsh - Co-Owner (JW)
+
+---
+
+OS: Jennifer, thanks for taking the time for onboarding. Let's refine your agent.
+
+JW: Absolutely! I've got my notes ready.
+
+OS: Great. Hours first - 7 AM to 7 PM Monday through Saturday, closed Sundays with emergency service?
+
+JW: Correct, but I want to add that on major holidays we're closed for regular service but emergencies are still handled. That includes New Year's Day, Memorial Day, July 4th, Labor Day, Thanksgiving, and Christmas.
+
+OS: I'll note holiday closures with emergency availability. Emergency line is 305-555-0176?
+
+JW: Yes, that's still valid. But we've improved our response. If the line doesn't answer, try TWO more times with 30 seconds between each attempt. Three total tries. We've found sometimes the on-call tech just misses the first ring.
+
+OS: Updating to three attempts before taking callback info. Emergency definitions?
+
+JW: Add power surges affecting the AC unit. We've seen more of those lately with the electrical grid issues. Also add unusual noises from the compressor - grinding or screeching sounds could mean imminent failure.
+
+OS: Adding power surges and unusual compressor noises to emergencies. Services?
+
+JW: Two additions. First, we now do mini-split installations - ductless systems. Very popular in older homes here. Second, we've added humidity control services - dehumidifiers, whole-home humidity solutions.
+
+OS: Mini-splits and humidity control, got it. Any service restrictions to update?
+
+JW: Yes. We don't service window units. If someone asks about window AC, politely let them know we focus on central and split systems only. Also, we've stopped working on systems older than 25 years - parts are too hard to find.
+
+OS: So window units are not serviced, and systems over 25 years old are declined?
+
+JW: Correct for window units. For older systems, don't decline outright - just say we'll need to assess first and may recommend replacement depending on what we find.
+
+OS: Good clarification. Any financial or payment updates?
+
+JW: Yes! We now accept all major credit cards and offer a senior citizen discount - 10% off for customers 65 and older. The agent can mention those if asked about payment options.
+
+OS: Senior discount and credit card acceptance noted. Anything else?
+
+JW: Last thing - we've partnered with FPL, the local power company, for rebates on high-efficiency installations. If anyone asks about new system pricing, mention that rebates may be available through FPL.
+
+OS: Excellent. This will make for a great v2 agent!
+
+JW: Can't wait to hear it!
+
+---
+END OF TRANSCRIPT

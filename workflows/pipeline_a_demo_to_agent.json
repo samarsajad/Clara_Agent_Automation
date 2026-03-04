@@ -1,0 +1,140 @@
+{
+  "name": "Clara AI - Demo to Agent Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "demo-call",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-demo",
+      "name": "Demo Call Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "demo-call-webhook"
+    },
+    {
+      "parameters": {
+        "functionCode": "// Extract account memo from transcript\nconst inputData = $input.first().json.body || $input.first().json || {};\nconst transcript = inputData.transcript || '';\nconst filename = inputData.filename || 'unknown.txt';\n\n// Simple hash function (no crypto module needed)\nfunction simpleHash(str) {\n  let hash = 0;\n  for (let i = 0; i < str.length; i++) {\n    const char = str.charCodeAt(i);\n    hash = ((hash << 5) - hash) + char;\n    hash = hash & hash;\n  }\n  return Math.abs(hash).toString(16).padStart(8, '0');\n}\n\n// Simple rule-based extraction\nfunction extractCompanyName(text) {\n  const patterns = [\n    /(?:company|business|we're|we are|this is|from|at)\\s+([A-Z][A-Za-z0-9\\s&'-]+(?:LLC|Inc|Corp|Co|Services|HVAC|Plumbing|Electrical|Mechanical)?)/gi\n  ];\n  for (const pattern of patterns) {\n    const match = text.match(pattern);\n    if (match) return match[1]?.trim();\n  }\n  return 'Unknown Company';\n}\n\nfunction extractBusinessHours(text) {\n  const timeMatch = text.match(/(\\d{1,2}(?::\\d{2})?\\s*(?:am|pm)?)\\s*(?:to|-|until)\\s*(\\d{1,2}(?::\\d{2})?\\s*(?:am|pm)?)/i);\n  return {\n    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],\n    start: timeMatch ? timeMatch[1] : '8:00 AM',\n    end: timeMatch ? timeMatch[2] : '5:00 PM',\n    timezone: 'EST'\n  };\n}\n\nfunction extractServices(text) {\n  const services = [];\n  const keywords = ['HVAC', 'heating', 'cooling', 'air conditioning', 'plumbing', 'electrical', 'maintenance', 'repair', 'installation'];\n  keywords.forEach(k => {\n    if (text.toLowerCase().includes(k.toLowerCase())) {\n      services.push(k);\n    }\n  });\n  return services.length > 0 ? services : ['General Services'];\n}\n\nfunction generateAccountId(name, hash) {\n  const clean = name.toLowerCase().replace(/[^a-z0-9]/g, '').substring(0, 10);\n  return `acc_${clean}_${hash.substring(0, 6)}`;\n}\n\nconst contentHash = simpleHash(transcript);\nconst companyName = extractCompanyName(transcript);\n\nconst accountMemo = {\n  account_id: generateAccountId(companyName, contentHash),\n  company_name: companyName,\n  extraction_timestamp: new Date().toISOString(),\n  source_hash: contentHash,\n  business_hours: extractBusinessHours(transcript),\n  office_address: null,\n  services_supported: extractServices(transcript),\n  emergency_definition: ['No Heat', 'No Cooling', 'Gas Leak', 'Water Leak'],\n  emergency_routing_rules: {\n    contacts: [],\n    order: 'sequential',\n    fallback: 'voicemail_with_callback'\n  },\n  non_emergency_routing_rules: {\n    action: 'schedule_callback',\n    message: 'Someone will call you back during business hours.'\n  },\n  call_transfer_rules: {\n    timeout_seconds: 30,\n    max_retries: 2,\n    failure_message: 'Unable to reach anyone. I will take your information for a callback.'\n  },\n  integration_constraints: [],\n  after_hours_flow_summary: '',\n  office_hours_flow_summary: '',\n  questions_or_unknowns: [],\n  notes: `Extracted from ${filename}`\n};\n\nreturn { json: accountMemo };"
+      },
+      "id": "extract-demo",
+      "name": "Extract Account Memo",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Generate Retell Agent configuration\nconst memo = $input.first().json;\n\nconst systemPrompt = `# ${memo.company_name} Virtual Receptionist\n\nYou are a professional virtual receptionist for ${memo.company_name}.\n\n**Business Hours**: ${memo.business_hours.start} - ${memo.business_hours.end} ${memo.business_hours.timezone}\n**Services**: ${memo.services_supported.join(', ')}\n\n## Office Hours Flow\n1. Greet warmly: \"Thank you for calling ${memo.company_name}. How may I help you?\"\n2. Identify purpose and collect: name, callback number, brief description\n3. Route appropriately or schedule callback\n4. If transfer fails: \"I'll ensure someone calls you back within the hour.\"\n5. Pre-close: \"Is there anything else I can help with?\"\n6. Close: \"Thank you for calling. Have a great day!\"\n\n## After Hours Flow\n1. Greet: \"Our office is currently closed. Is this an emergency?\"\n2. For emergencies (${memo.emergency_definition.join(', ')}): collect name, number, address quickly and attempt transfer\n3. For non-emergencies: take callback info for next business day\n4. Reassure and close\n\n## Rules\n- Never mention internal systems to callers\n- Only collect essential information\n- Always confirm next steps before ending call`;\n\nconst agentConfig = {\n  metadata: {\n    account_id: memo.account_id,\n    version: 'v1',\n    generated_at: new Date().toISOString(),\n    source: 'demo_call'\n  },\n  agent_name: `${memo.company_name} Virtual Receptionist`,\n  voice_config: {\n    voice_id: 'eleven_labs_rachel',\n    voice_style: 'professional'\n  },\n  system_prompt: systemPrompt,\n  key_variables: {\n    company_name: memo.company_name,\n    timezone: memo.business_hours.timezone,\n    business_hours_start: memo.business_hours.start,\n    business_hours_end: memo.business_hours.end,\n    emergency_triggers: memo.emergency_definition\n  },\n  call_transfer_protocol: {\n    enabled: true,\n    timeout_ms: memo.call_transfer_rules.timeout_seconds * 1000,\n    max_retries: memo.call_transfer_rules.max_retries\n  },\n  fallback_protocol: {\n    on_transfer_fail: {\n      action: 'collect_callback_info',\n      message: memo.call_transfer_rules.failure_message\n    }\n  }\n};\n\nreturn {\n  json: {\n    account_memo: memo,\n    agent_config: agentConfig\n  }\n};"
+      },
+      "id": "generate-agent",
+      "name": "Generate Agent Config",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Prepare data for storage (returned as JSON response)\nconst data = $input.first().json;\n\nreturn {\n  json: {\n    status: 'success',\n    account_id: data.account_memo.account_id,\n    version: 'v1',\n    account_memo: data.account_memo,\n    agent_config: data.agent_config,\n    system_prompt: data.agent_config.system_prompt\n  }\n};"
+      },
+      "id": "save-outputs",
+      "name": "Save to Storage",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Create tracking task (returned in response)\nconst result = $input.first().json;\n\nconst task = {\n  task_id: `task_${result.account_id}_setup_${Date.now()}`,\n  account_id: result.account_id,\n  task_type: 'agent_setup',\n  description: `Review and deploy v1 agent for ${result.account_id}`,\n  status: 'ready_for_review',\n  created_at: new Date().toISOString()\n};\n\nreturn {\n  json: {\n    ...result,\n    task: task\n  }\n};"
+      },
+      "id": "create-task",
+      "name": "Create Tracking Task",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1050, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}"
+      },
+      "id": "respond-demo",
+      "name": "Respond Success",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1250, 300]
+    }
+  ],
+  "connections": {
+    "Demo Call Webhook": {
+      "main": [
+        [
+          {
+            "node": "Extract Account Memo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Account Memo": {
+      "main": [
+        [
+          {
+            "node": "Generate Agent Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Agent Config": {
+      "main": [
+        [
+          {
+            "node": "Save to Storage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save to Storage": {
+      "main": [
+        [
+          {
+            "node": "Create Tracking Task",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Tracking Task": {
+      "main": [
+        [
+          {
+            "node": "Respond Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [
+    {
+      "name": "clara-ai",
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    }
+  ],
+  "triggerCount": 1,
+  "updatedAt": "2026-03-04T00:00:00.000Z",
+  "versionId": "1"
+}

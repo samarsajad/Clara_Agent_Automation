@@ -1,0 +1,58 @@
+ONBOARDING CALL TRANSCRIPT - Summit HVAC Services
+
+Date: 2026-02-22
+Duration: 30 minutes
+Participants: Clara Onboarding Specialist (OS), Tom Mitchell - Owner (TM)
+
+---
+
+OS: Hi Tom, thanks for joining the onboarding call. We've built out the preliminary agent based on our demo call. Let's make sure everything is accurate and add any additional details.
+
+TM: Sounds good, let's do it.
+
+OS: First, let me confirm your business hours - we have Monday through Friday, 7 AM to 6 PM Mountain Time, and Saturdays 8 to noon?
+
+TM: Actually, I need to update that. We've decided to extend our weekday hours. Now it's 7 AM to 7 PM Monday through Friday. Saturdays stay the same - 8 to noon.
+
+OS: Got it, updating to 7 PM closing time on weekdays. Anything else about hours?
+
+TM: No, that's it.
+
+OS: For emergency definitions, we have: no heat in winter, no AC in summer when dangerous, gas leaks, and carbon monoxide alerts. Anything to add?
+
+TM: Yes, add frozen pipes and also water heater failures - those can be emergencies too, especially if there's water damage.
+
+OS: Perfect. Emergency contacts - Jake at 303-555-0147 first, then Maria at 303-555-0198?
+
+TM: That's right. But I want to add a third backup - if neither of them answers, try our office manager Linda at 303-555-0156. She can help coordinate if the techs are unreachable.
+
+OS: Great, adding Linda as a third tier backup. Any changes to the callback timeframe?
+
+TM: Make it 10 minutes instead of 15 for emergencies. We want to be more responsive.
+
+OS: Noted. Any additional services we should mention?
+
+TM: Actually yes - we've started offering duct sealing and insulation services. Not duct cleaning, which we still don't do, but duct sealing and insulation for energy efficiency.
+
+OS: Got it - adding duct sealing and insulation. Still no duct cleaning, correct?
+
+TM: Correct. Never duct cleaning.
+
+OS: Any new constraints or things the agent should know?
+
+TM: One more thing - we've partnered with a home warranty company. If someone mentions they have a home warranty, the agent should let them know they need to contact their warranty company first to get authorization. We can't just show up on warranty calls without prior auth.
+
+OS: That's important. So if warranty is mentioned, direct them to their warranty company first?
+
+TM: Exactly. Tell them we're happy to help but the warranty company needs to authorize the visit first.
+
+OS: Perfect. Anything else, Tom?
+
+TM: I think that covers it. Oh wait - one more thing. For non-emergencies, instead of just "next business day," the agent can say we typically call back within 2-4 hours during business hours. We're pretty quick.
+
+OS: Great addition. We'll update the agent with all these changes. You should receive the v2 configuration shortly.
+
+TM: Looking forward to it!
+
+---
+END OF TRANSCRIPT

@@ -1,0 +1,54 @@
+DEMO CALL TRANSCRIPT - Arctic Breeze AC & Heating
+
+Date: 2026-02-18
+Duration: 20 minutes
+Participants: Clara Sales Rep (SR), Jennifer Walsh - Co-Owner (JW)
+
+---
+
+SR: Jennifer, thank you for meeting with us. Tell me about Arctic Breeze.
+
+JW: Sure! We're Arctic Breeze AC & Heating. Family business here in Miami, Florida. We specialize in air conditioning - which is critical here in South Florida, as you can imagine!
+
+SR: I bet! What services exactly?
+
+JW: AC installation, repair, and maintenance. We also do heating systems, though that's a smaller part of our business given the climate. And we've recently added indoor air quality services - air purifiers, UV lights, that kind of thing.
+
+SR: Hours of operation?
+
+JW: We're open 7 AM to 7 PM Monday through Saturday. Eastern Time. Sundays we're closed but have emergency service available.
+
+SR: Location?
+
+JW: 1567 Biscayne Boulevard, Miami, FL 33132.
+
+SR: What do you consider an emergency?
+
+JW: No AC in summer is the big one - people can get seriously ill in this heat. Also flooding from AC drain lines, electrical issues with the unit, and of course any refrigerant leaks.
+
+SR: How should emergencies be handled after hours?
+
+JW: Call our emergency line - 305-555-0176. That goes to whoever's on rotation. If they don't answer in 30 seconds, try once more. If still no answer, get all the customer details and promise a callback within 30 minutes.
+
+SR: What info do you need from emergency callers?
+
+JW: Name, phone number, address, and briefly what's happening. Don't need their life story - just enough to know what we're walking into.
+
+SR: Non-emergency after-hours calls?
+
+JW: Message for callback next business day. But make sure to ask if it might become an emergency - like if their AC is struggling, it might fail completely overnight.
+
+SR: Any systems you use?
+
+JW: Jobber for all our scheduling and CRM. Don't book anything directly in it - just collect info.
+
+SR: Other instructions?
+
+JW: We do free estimates for new installations. You can mention that if someone asks about getting a new system. But don't promise anything for repairs.
+
+SR: This is great info, Jennifer. We'll build out your agent.
+
+JW: Looking forward to hearing how it sounds!
+
+---
+END OF TRANSCRIPT

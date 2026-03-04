@@ -1,0 +1,128 @@
+{
+  "account_id": "acc_summithvac_2e344a",
+  "changelog_generated": "2026-03-04T18:16:34.091911Z",
+  "versions": {
+    "v1": {
+      "timestamp": "2026-03-04T18:12:36.417320Z",
+      "source": "demo_call"
+    },
+    "v2": {
+      "timestamp": "2026-03-04T18:16:34.091855Z",
+      "source": "onboarding"
+    }
+  },
+  "changes": [
+    {
+      "type": "modified",
+      "path": "services_supported",
+      "old_value": [
+        "Hvac",
+        "Maintenance Contracts And Some Light Plumbing",
+        "Air Conditioning",
+        "Ac",
+        "Commercial",
+        "Does Summit Hvac",
+        "Plumbing",
+        "Cooling",
+        "Installation",
+        "Residential",
+        "That Service",
+        "Repair",
+        "Maintenance",
+        "Ductwork",
+        "Heating"
+      ],
+      "new_value": [
+        "Hvac",
+        "Maintenance Contracts And Some Light Plumbing",
+        "Air Conditioning",
+        "Ac",
+        "Commercial",
+        "Does Summit Hvac",
+        "Plumbing",
+        "Cooling",
+        "Installation",
+        "Residential",
+        "That Service",
+        "Repair",
+        "Maintenance",
+        "Ductwork",
+        "Heating",
+        "Ing Duct Sealing And Insulation Service",
+        "Duct Cleaning"
+      ],
+      "items_added": [
+        "Ing Duct Sealing And Insulation Service",
+        "Duct Cleaning"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "emergency_definition",
+      "old_value": [
+        "Gas Leak",
+        "Carbon Monoxide",
+        "No Heat",
+        "No Ac"
+      ],
+      "new_value": [
+        "Gas Leak",
+        "Carbon Monoxide",
+        "No Heat",
+        "No Ac",
+        "Backup",
+        "Frozen Pipes"
+      ],
+      "items_added": [
+        "Backup",
+        "Frozen Pipes"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "questions_or_unknowns",
+      "old_value": [
+        "Business hours start time not specified",
+        "Emergency contact numbers not provided"
+      ],
+      "new_value": [
+        "Business hours start time not specified",
+        "Emergency contact numbers not provided",
+        "Office address not provided"
+      ],
+      "items_added": [
+        "Office address not provided"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "integration_constraints",
+      "old_value": [
+        "Do not directly interact with it - just collect info and we'll enter it manually for now",
+        "Do not quote prices - just say we'll have someone call with a quote",
+        "Do not do ductwork cleaning, so if someone asks, let them know we don't offer that service"
+      ],
+      "new_value": [
+        "Do not directly interact with it - just collect info and we'll enter it manually for now",
+        "Do not quote prices - just say we'll have someone call with a quote",
+        "Do not do ductwork cleaning, so if someone asks, let them know we don't offer that service",
+        "Do not do, but duct sealing and insulation for energy efficiency",
+        "Do not duct cleaning"
+      ],
+      "items_added": [
+        "Do not do, but duct sealing and insulation for energy efficiency",
+        "Do not duct cleaning"
+      ],
+      "items_removed": []
+    }
+  ],
+  "summary": {
+    "total_changes": 4,
+    "added": 0,
+    "modified": 4,
+    "removed": 0
+  }
+}

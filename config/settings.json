@@ -1,0 +1,31 @@
+{
+  "project_name": "Clara AI Automation Pipeline",
+  "version": "1.0.0",
+  "paths": {
+    "demo_calls": "./data/demo_calls",
+    "onboarding_calls": "./data/onboarding_calls",
+    "outputs": "./outputs/accounts",
+    "templates": "./templates",
+    "changelog": "./changelog"
+  },
+  "extraction": {
+    "use_llm": false,
+    "llm_provider": "ollama",
+    "ollama_model": "llama3.2:3b",
+    "ollama_base_url": "http://localhost:11434"
+  },
+  "retell": {
+    "api_base_url": "https://api.retellai.com",
+    "manual_import": true,
+    "voice_style": "professional",
+    "default_voice_id": "eleven_labs_rachel"
+  },
+  "task_tracker": {
+    "provider": "local",
+    "tasks_file": "./outputs/tasks.json"
+  },
+  "n8n": {
+    "webhook_base_url": "http://localhost:5678",
+    "workflow_timeout": 300000
+  }
+}

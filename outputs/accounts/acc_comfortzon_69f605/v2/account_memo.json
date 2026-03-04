@@ -1,0 +1,78 @@
+{
+  "account_id": "acc_comfortzon_69f605",
+  "company_name": "Comfort Zone Heating & Cooling LLC",
+  "extraction_timestamp": "2026-03-04T18:56:58.416228Z",
+  "source_hash": "69f605def370ec00afd066fdf9204a96",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "9:00 AM",
+    "end": "2:00 PM",
+    "timezone": "CST"
+  },
+  "office_address": "2847 North Clark Street, Chicago, IL 60657",
+  "services_supported": [
+    "Residential",
+    "Ac",
+    "Air Conditioning",
+    "Commercial",
+    "Ventilation",
+    "Heating",
+    "Cooling",
+    "Hvac",
+    "But We Do Make Exceptions For Small Commercial Spac",
+    "Repair",
+    "Maintenance",
+    "Heat Pump",
+    "Installation",
+    "Which Is Mostly True"
+  ],
+  "emergency_definition": [
+    "No Cooling",
+    "Water Leak",
+    "No Heat",
+    "Carbon Monoxide"
+  ],
+  "emergency_routing_rules": {
+    "contacts": [
+      {
+        "type": "primary",
+        "number": "312-555-0201",
+        "name": "On-Call Technician"
+      }
+    ],
+    "order": "sequential",
+    "fallback": "voicemail_with_callback"
+  },
+  "non_emergency_routing_rules": {
+    "action": "schedule_callback",
+    "message": "I'll make sure someone from our team calls you back during business hours."
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "failure_message": "I apologize, but I'm unable to reach anyone at the moment. Let me take your information and ensure someone calls you back as soon as possible.",
+    "transfer_to": []
+  },
+  "integration_constraints": [
+    "Do not try to book appointments directly - just gather info for callbacks",
+    "Do not quote prices to anyone",
+    "Do not do commercial work - strictly residential",
+    "Do not do commercial, which is mostly true, but we do make exceptions for small commercial spaces under 3,000 square feet",
+    "Do not go into details, just mention it's available",
+    "Do not promises same-day service"
+  ],
+  "after_hours_flow_summary": "normally",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Business hours start time not specified",
+    "Emergency contact numbers not provided",
+    "Office address not provided"
+  ],
+  "notes": ""
+}

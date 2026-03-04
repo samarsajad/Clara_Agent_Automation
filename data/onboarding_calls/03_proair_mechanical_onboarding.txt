@@ -1,0 +1,54 @@
+ONBOARDING CALL TRANSCRIPT - ProAir Mechanical Services
+
+Date: 2026-02-24
+Duration: 20 minutes
+Participants: Clara Onboarding Specialist (OS), Mike Rodriguez - Owner (MR)
+
+---
+
+OS: Mike, good to speak with you again. Let's finalize your agent configuration.
+
+MR: Good, I've been thinking about some things since our demo call.
+
+OS: Excellent. Let's go through them. First, your hours - 6 AM to 4 PM Arizona Time, Monday-Friday?
+
+MR: That's still accurate. No changes there.
+
+OS: Emergency definitions - walk-in cooler/freezer failures, complete AC failures, anything stopping business operations?
+
+MR: Yes, but I want to add rooftop unit failures to that list specifically. A lot of our clients have RTUs, and those failing can shut down their whole building.
+
+OS: Adding RTU failures to emergencies. Dispatch supervisor at 602-555-0234?
+
+MR: Yes. But I want to add a priority system. For restaurant refrigeration emergencies - walk-ins and freezers - make those priority one because food spoilage is expensive. Regular HVAC can be priority two.
+
+OS: So restaurant refrigeration gets flagged as highest priority?
+
+MR: Exactly. If someone calls about a dead walk-in cooler, that's urgent urgent. Needs attention within an hour if possible.
+
+OS: Understood. I'll add priority flagging for refrigeration. Any new services?
+
+MR: Yes, we've expanded into commercial kitchen ventilation. Exhaust hoods, makeup air systems. Add that to our services.
+
+OS: Got it, commercial kitchen ventilation added. Constraints?
+
+MR: Still the same - never create sprinkler jobs in ServiceTrade. Actually, expand that. Never create ANY jobs in ServiceTrade directly. Also never mention ServiceTrade to the customer.
+
+OS: Clarified - no direct ServiceTrade job creation, and don't mention it to callers. Anything else?
+
+MR: One more. We have different rates for existing contract customers versus new customers. The agent should ask if they're an existing customer or new. If existing, get their company name to look them up. New customers should be told there's an emergency dispatch fee.
+
+OS: Should the agent quote the fee amount?
+
+MR: No, just mention there's a dispatch fee. Tell new customers the dispatcher will confirm the fee when they call back.
+
+OS: Perfect. Any weekend changes?
+
+MR: Actually yes - we're now offering Saturday emergency service from 7 AM to 3 PM. Emergency only, no regular service calls. Add that in.
+
+OS: Adding Saturday emergency hours 7 AM to 3 PM. Great updates, Mike. V2 coming your way!
+
+MR: Appreciate it.
+
+---
+END OF TRANSCRIPT

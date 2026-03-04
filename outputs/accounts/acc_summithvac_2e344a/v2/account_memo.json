@@ -1,0 +1,76 @@
+{
+  "account_id": "acc_summithvac_2e344a",
+  "company_name": "Summit HVAC Services",
+  "extraction_timestamp": "2026-03-04T18:16:34.091855Z",
+  "source_hash": "2e344acad68be051866d404aa8b7c325",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": null,
+    "end": null,
+    "timezone": "MST"
+  },
+  "office_address": "4521 Mountain View Drive, Denver, CO 80202",
+  "services_supported": [
+    "Hvac",
+    "Maintenance Contracts And Some Light Plumbing",
+    "Air Conditioning",
+    "Ac",
+    "Commercial",
+    "Does Summit Hvac",
+    "Plumbing",
+    "Cooling",
+    "Installation",
+    "Residential",
+    "That Service",
+    "Repair",
+    "Maintenance",
+    "Ductwork",
+    "Heating",
+    "Ing Duct Sealing And Insulation Service",
+    "Duct Cleaning"
+  ],
+  "emergency_definition": [
+    "Gas Leak",
+    "Carbon Monoxide",
+    "No Heat",
+    "No Ac",
+    "Backup",
+    "Frozen Pipes"
+  ],
+  "emergency_routing_rules": {
+    "contacts": [],
+    "order": "sequential",
+    "fallback": "voicemail_with_callback"
+  },
+  "non_emergency_routing_rules": {
+    "action": "schedule_callback",
+    "message": "I'll make sure someone from our team calls you back during business hours."
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "failure_message": "I apologize, but I'm unable to reach anyone at the moment. Let me take your information and ensure someone calls you back as soon as possible.",
+    "transfer_to": []
+  },
+  "integration_constraints": [
+    "Do not directly interact with it - just collect info and we'll enter it manually for now",
+    "Do not quote prices - just say we'll have someone call with a quote",
+    "Do not do ductwork cleaning, so if someone asks, let them know we don't offer that service",
+    "Do not do, but duct sealing and insulation for energy efficiency",
+    "Do not duct cleaning"
+  ],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Business hours start time not specified",
+    "Emergency contact numbers not provided",
+    "Office address not provided"
+  ],
+  "notes": ""
+}

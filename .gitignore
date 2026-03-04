@@ -1,0 +1,63 @@
+# Clara AI Automation Pipeline - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# n8n data (contains credentials)
+n8n_data/
+
+# Temporary files
+data/temp_*.txt
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# Environment variables (if used)
+.env
+.env.local
+
+# Keep outputs in git for demo purposes, but typically you'd ignore:
+# outputs/
+
+# Don't ignore sample data
+!data/demo_calls/*.txt
+!data/onboarding_calls/*.txt

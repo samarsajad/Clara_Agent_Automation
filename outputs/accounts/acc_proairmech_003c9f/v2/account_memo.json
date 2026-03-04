@@ -1,0 +1,77 @@
+{
+  "account_id": "acc_proairmech_003c9f",
+  "company_name": "ProAir Mechanical Services Inc",
+  "extraction_timestamp": "2026-03-04T18:56:58.453686Z",
+  "source_hash": "003c9f0d170a01883607b746ddc5e4f2",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "7:00 AM",
+    "end": "3:00 PM",
+    "timezone": "EST"
+  },
+  "office_address": null,
+  "services_supported": [
+    "Residential",
+    "Ac",
+    "Refrigeration",
+    "Commercial",
+    "Hvac And Refrigeration",
+    "Hvac",
+    "For Our Contrac",
+    "Ing Saturday Emergency Service",
+    "Service Calls",
+    "Ventilation"
+  ],
+  "emergency_definition": [
+    "No Heat (Winter)",
+    "No Cooling (Summer)",
+    "Gas Leak",
+    "Water Leak",
+    "Carbon Monoxide Alert"
+  ],
+  "emergency_routing_rules": {
+    "contacts": [
+      {
+        "type": "primary",
+        "number": "602-555-0234",
+        "name": "On-Call Technician"
+      }
+    ],
+    "order": "sequential",
+    "fallback": "voicemail_with_callback"
+  },
+  "non_emergency_routing_rules": {
+    "action": "schedule_callback",
+    "message": "I'll make sure someone from our team calls you back during business hours."
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "failure_message": "I apologize, but I'm unable to reach anyone at the moment. Let me take your information and ensure someone calls you back as soon as possible.",
+    "transfer_to": []
+  },
+  "integration_constraints": [
+    "Do not interact with it directly",
+    "Do not create new jobs in ServiceTrade for sprinkler systems",
+    "Do not handle fire suppression, that's a different contractor",
+    "Do not quote that",
+    "Never create sprinkler jobs in ServiceTrade",
+    "Do not create ANY jobs in ServiceTrade directly",
+    "Do not mention it to callers",
+    "Do not create sprinkler jobs in ServiceTrade",
+    "Do not mention ServiceTrade to the customer"
+  ],
+  "after_hours_flow_summary": "are emergencies",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Office address not provided",
+    "Emergency contact numbers not provided"
+  ],
+  "notes": ""
+}

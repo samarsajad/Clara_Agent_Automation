@@ -1,0 +1,151 @@
+{
+  "name": "Clara AI - Onboarding to Agent Update Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "onboarding",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-onboarding",
+      "name": "Onboarding Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "onboarding-webhook"
+    },
+    {
+      "parameters": {
+        "functionCode": "// Match onboarding to existing account\nconst inputData = $input.first().json.body || $input.first().json || {};\nconst transcript = inputData.transcript || '';\nconst accountId = inputData.account_id || 'acc_demo_001';\nconst filename = inputData.filename || '';\n\n// V1 memo placeholder - in real scenario would load from storage\nconst v1Memo = inputData.v1_memo || {\n  account_id: accountId,\n  company_name: 'Demo Company',\n  extraction_timestamp: new Date(Date.now() - 86400000).toISOString(),\n  business_hours: {\n    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],\n    start: '8:00 AM',\n    end: '5:00 PM',\n    timezone: 'EST'\n  },\n  services_supported: ['HVAC', 'heating', 'cooling'],\n  emergency_definition: ['No Heat', 'No Cooling', 'Gas Leak'],\n  emergency_routing_rules: { contacts: [], order: 'sequential', fallback: 'voicemail' },\n  non_emergency_routing_rules: { action: 'schedule_callback' },\n  call_transfer_rules: { timeout_seconds: 30, max_retries: 2 },\n  integration_constraints: []\n};\n\nreturn {\n  json: {\n    account_id: accountId,\n    v1_memo: v1Memo,\n    transcript: transcript,\n    filename: filename\n  }\n};"
+      },
+      "id": "match-account",
+      "name": "Match to Account",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Extract updates from onboarding transcript\nconst data = $input.first().json;\nconst transcript = data.transcript;\nconst v1Memo = data.v1_memo;\n\n// Extract potential updates\nfunction extractBusinessHours(text) {\n  const timeMatch = text.match(/(\\d{1,2}(?::\\d{2})?\\s*(?:am|pm|AM|PM)?)\\s*(?:to|-|until)\\s*(\\d{1,2}(?::\\d{2})?\\s*(?:am|pm|AM|PM)?)/i);\n  if (timeMatch) {\n    return {\n      days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],\n      start: timeMatch[1],\n      end: timeMatch[2],\n      timezone: v1Memo.business_hours?.timezone || 'EST'\n    };\n  }\n  return null;\n}\n\nfunction extractServices(text) {\n  const services = [];\n  const keywords = ['HVAC', 'heating', 'cooling', 'air conditioning', 'plumbing', 'electrical', 'maintenance', 'repair', 'installation', 'water heater'];\n  keywords.forEach(k => {\n    if (text.toLowerCase().includes(k.toLowerCase())) {\n      services.push(k);\n    }\n  });\n  return services;\n}\n\nfunction extractEmergencyTriggers(text) {\n  const triggers = [];\n  const keywords = ['no heat', 'no cooling', 'gas leak', 'water leak', 'flooding', 'burst pipe', 'carbon monoxide', 'water heater'];\n  keywords.forEach(k => {\n    if (text.toLowerCase().includes(k.toLowerCase())) {\n      triggers.push(k.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));\n    }\n  });\n  return triggers;\n}\n\n// Build updates object\nconst updates = {};\n\nconst newHours = extractBusinessHours(transcript);\nif (newHours) {\n  updates.business_hours = newHours;\n}\n\nconst newServices = extractServices(transcript);\nconst existingServices = new Set(v1Memo.services_supported || []);\nconst addedServices = newServices.filter(s => !existingServices.has(s));\nif (addedServices.length > 0) {\n  updates.services_supported = [...existingServices, ...addedServices];\n}\n\nconst newEmergencies = extractEmergencyTriggers(transcript);\nconst existingEmergencies = new Set(v1Memo.emergency_definition || []);\nconst addedEmergencies = newEmergencies.filter(e => !existingEmergencies.has(e));\nif (addedEmergencies.length > 0) {\n  updates.emergency_definition = [...existingEmergencies, ...addedEmergencies];\n}\n\nreturn {\n  json: {\n    account_id: data.account_id,\n    v1_memo: v1Memo,\n    updates: updates,\n    updates_count: Object.keys(updates).length\n  }\n};"
+      },
+      "id": "extract-updates",
+      "name": "Extract Updates",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Apply updates and create v2 memo\nconst data = $input.first().json;\nconst v1Memo = data.v1_memo;\nconst updates = data.updates;\n\n// Deep clone v1 and apply updates\nconst v2Memo = JSON.parse(JSON.stringify(v1Memo));\n\nfor (const [key, value] of Object.entries(updates)) {\n  v2Memo[key] = value;\n}\n\nv2Memo.extraction_timestamp = new Date().toISOString();\n\n// Compute changes\nconst changes = [];\nfor (const key of Object.keys(updates)) {\n  const oldVal = v1Memo[key];\n  const newVal = v2Memo[key];\n  \n  if (Array.isArray(oldVal) && Array.isArray(newVal)) {\n    const added = newVal.filter(x => !oldVal.includes(x));\n    changes.push({\n      type: 'modified',\n      path: key,\n      old_value: oldVal,\n      new_value: newVal,\n      items_added: added\n    });\n  } else {\n    changes.push({\n      type: 'modified',\n      path: key,\n      old_value: oldVal,\n      new_value: newVal\n    });\n  }\n}\n\nconst changelog = {\n  account_id: data.account_id,\n  changelog_generated: new Date().toISOString(),\n  versions: {\n    v1: { timestamp: v1Memo.extraction_timestamp, source: 'demo_call' },\n    v2: { timestamp: v2Memo.extraction_timestamp, source: 'onboarding' }\n  },\n  changes: changes,\n  summary: { total_changes: changes.length }\n};\n\nreturn {\n  json: {\n    account_id: data.account_id,\n    v2_memo: v2Memo,\n    changelog: changelog\n  }\n};"
+      },
+      "id": "create-v2",
+      "name": "Create V2 Memo",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Generate v2 agent config\nconst data = $input.first().json;\nconst memo = data.v2_memo;\n\nconst systemPrompt = `# ${memo.company_name} Virtual Receptionist (v2)\n\nYou are a professional virtual receptionist for ${memo.company_name}.\n\n**Business Hours**: ${memo.business_hours.start} - ${memo.business_hours.end} ${memo.business_hours.timezone}\n**Services**: ${memo.services_supported.join(', ')}\n\n## Office Hours Flow\n1. Greet warmly: \"Thank you for calling ${memo.company_name}. How may I help you?\"\n2. Identify purpose and collect: name, callback number, brief description\n3. Route appropriately or schedule callback\n4. If transfer fails: \"I'll ensure someone calls you back within the hour.\"\n5. Pre-close: \"Is there anything else I can help with?\"\n6. Close: \"Thank you for calling. Have a great day!\"\n\n## After Hours Flow\n1. Greet: \"Our office is currently closed. Is this an emergency?\"\n2. For emergencies (${memo.emergency_definition.join(', ')}): collect name, number, address quickly and attempt transfer\n3. For non-emergencies: take callback info for next business day\n4. Reassure and close\n\n## Rules\n- Never mention internal systems to callers\n- Only collect essential information\n- Always confirm next steps before ending call`;\n\nconst agentConfig = {\n  metadata: {\n    account_id: memo.account_id,\n    version: 'v2',\n    generated_at: new Date().toISOString(),\n    source: 'onboarding'\n  },\n  agent_name: `${memo.company_name} Virtual Receptionist`,\n  system_prompt: systemPrompt,\n  key_variables: {\n    company_name: memo.company_name,\n    timezone: memo.business_hours.timezone,\n    emergency_triggers: memo.emergency_definition\n  }\n};\n\nreturn {\n  json: {\n    account_id: data.account_id,\n    v2_memo: memo,\n    v2_agent_config: agentConfig,\n    changelog: data.changelog\n  }\n};"
+      },
+      "id": "generate-v2-agent",
+      "name": "Generate V2 Agent",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1050, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "// Prepare response (no file system access in n8n sandbox)\nconst data = $input.first().json;\n\nreturn {\n  json: {\n    status: 'success',\n    account_id: data.account_id,\n    version: 'v2',\n    v2_memo: data.v2_memo,\n    v2_agent_config: data.v2_agent_config,\n    changelog: data.changelog,\n    changes_count: data.changelog.summary.total_changes\n  }\n};"
+      },
+      "id": "save-v2",
+      "name": "Save V2 Outputs",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1250, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}"
+      },
+      "id": "respond-onboarding",
+      "name": "Respond Success",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1450, 300]
+    }
+  ],
+  "connections": {
+    "Onboarding Webhook": {
+      "main": [
+        [
+          {
+            "node": "Match to Account",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Match to Account": {
+      "main": [
+        [
+          {
+            "node": "Extract Updates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Updates": {
+      "main": [
+        [
+          {
+            "node": "Create V2 Memo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create V2 Memo": {
+      "main": [
+        [
+          {
+            "node": "Generate V2 Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate V2 Agent": {
+      "main": [
+        [
+          {
+            "node": "Save V2 Outputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save V2 Outputs": {
+      "main": [
+        [
+          {
+            "node": "Respond Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

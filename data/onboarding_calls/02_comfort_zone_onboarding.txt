@@ -1,0 +1,48 @@
+ONBOARDING CALL TRANSCRIPT - Comfort Zone Heating & Cooling
+
+Date: 2026-02-23
+Duration: 25 minutes
+Participants: Clara Onboarding Specialist (OS), Sarah Chen - Operations Manager (SC)
+
+---
+
+OS: Sarah, welcome to onboarding! Let's refine your agent based on what we learned in the demo.
+
+SC: Great, I've been looking forward to this.
+
+OS: Your hours are currently set to Monday-Friday 8 AM to 5 PM Central. Any changes?
+
+SC: Yes! We're actually expanding. Starting next month we'll be open Saturdays from 9 AM to 2 PM as well. Go ahead and add that in now.
+
+OS: Perfect, adding Saturday hours 9 AM to 2 PM. Emergency protocols - currently we have the on-call line at 312-555-0199 with 45 second ring time?
+
+SC: That's correct. But add that if it's a gas smell or carbon monoxide situation, tell the caller to evacuate the building and call 911 first, then call us. Safety first.
+
+OS: Excellent safety protocol. I'll add that evacuation instruction for gas and CO emergencies.
+
+SC: Thanks. Also, we've hired a dedicated after-hours dispatcher. New number is 312-555-0201. Use that instead of the old on-call line.
+
+OS: Updating to the new dispatch number. Anything about services?
+
+SC: We've added heat pump services - installation, repair, and maintenance. With the push for electrification, lots of customers are asking about heat pumps now.
+
+OS: Adding heat pump services. Any other changes?
+
+SC: Yes, about commercial - I said we don't do commercial, which is mostly true, but we do make exceptions for small commercial spaces under 3,000 square feet. Like small offices or retail shops. If someone calls about a larger commercial building, politely decline. Small spaces we can discuss.
+
+OS: So for commercial inquiries, small spaces under 3,000 sq ft are okay to book callbacks, larger ones should be politely declined?
+
+SC: Exactly. And one more thing - we've partnered with a local financing company. If customers ask about payment options, the agent can mention we offer financing through a partner. Don't go into details, just mention it's available.
+
+OS: Got it. Any integration updates?
+
+SC: Nope, still using Housecall Pro. Oh, but make sure the agent never promises same-day service. We try our best but can't guarantee it. Always say "as soon as possible" rather than specific timeframes.
+
+OS: Understood, no same-day promises. Anything else?
+
+SC: I think we're good. This is going to be a big improvement over our old answering service.
+
+OS: We're confident you'll see the difference. Expect the v2 agent shortly!
+
+---
+END OF TRANSCRIPT

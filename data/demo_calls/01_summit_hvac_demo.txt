@@ -1,0 +1,50 @@
+DEMO CALL TRANSCRIPT - Summit HVAC Services
+
+Date: 2026-02-15
+Duration: 18 minutes
+Participants: Clara Sales Rep (SR), Tom Mitchell - Owner (TM)
+
+---
+
+SR: Good afternoon, thank you for taking the time to speak with us today. I'm reaching out from Clara AI. Could you start by telling me a bit about your company?
+
+TM: Sure thing. This is Summit HVAC Services. We're based out of Denver, Colorado. Been in business for about 12 years now.
+
+SR: That's great. What services does Summit HVAC provide?
+
+TM: We do the full range - heating, cooling, air conditioning installation and repair. We handle residential and commercial clients. Also do maintenance contracts and some light plumbing when it comes to water heaters.
+
+SR: Understood. What are your current business hours?
+
+TM: We're open Monday through Friday, 7 AM to 6 PM Mountain Time. Saturdays we have a skeleton crew from 8 to noon for emergencies.
+
+SR: And your office address?
+
+TM: We're at 4521 Mountain View Drive, Denver, CO 80202.
+
+SR: Perfect. Now, how do you currently handle after-hours calls, especially emergencies?
+
+TM: Right now we have an answering service, but honestly it's hit or miss. For emergencies - and by that I mean no heat in winter, no AC in summer when it's dangerous, gas leaks, carbon monoxide alerts - those need immediate attention. We have two techs that rotate being on call.
+
+SR: Who should emergency calls be routed to?
+
+TM: First try Jake, our lead tech at 303-555-0147. If he doesn't answer after 30 seconds, try Maria at 303-555-0198. If neither answers, get the caller's info and we'll call back within 15 minutes.
+
+SR: Got it. What about non-emergency calls after hours?
+
+TM: Take a message, get their name and number, and we'll call them back first thing next business day.
+
+SR: Any systems you use for scheduling or dispatch that we should know about?
+
+TM: We use ServiceTitan for everything. Scheduling, dispatch, invoicing. Whatever virtual agent you set up shouldn't directly interact with it - just collect info and we'll enter it manually for now.
+
+SR: Any other special instructions or things callers frequently ask?
+
+TM: Yeah, people always ask about pricing. The agent shouldn't quote prices - just say we'll have someone call with a quote. Also, we don't do ductwork cleaning, so if someone asks, let them know we don't offer that service.
+
+SR: This is very helpful, Tom. We'll put together a preliminary agent configuration for you to review.
+
+TM: Sounds good. Looking forward to it.
+
+---
+END OF TRANSCRIPT

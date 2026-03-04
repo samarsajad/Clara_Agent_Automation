@@ -1,0 +1,131 @@
+{
+  "account_id": "acc_comfortzon_69f605",
+  "changelog_generated": "2026-03-04T18:56:58.416669Z",
+  "versions": {
+    "v1": {
+      "timestamp": "2026-03-04T18:56:58.007039Z",
+      "source": "demo_call"
+    },
+    "v2": {
+      "timestamp": "2026-03-04T18:56:58.416228Z",
+      "source": "onboarding"
+    }
+  },
+  "changes": [
+    {
+      "type": "modified",
+      "path": "questions_or_unknowns",
+      "old_value": [
+        "Business hours start time not specified",
+        "Emergency contact numbers not provided"
+      ],
+      "new_value": [
+        "Business hours start time not specified",
+        "Emergency contact numbers not provided",
+        "Office address not provided"
+      ],
+      "items_added": [
+        "Office address not provided"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "added",
+      "path": "business_hours.start",
+      "new_value": "9:00 AM"
+    },
+    {
+      "type": "added",
+      "path": "business_hours.end",
+      "new_value": "2:00 PM"
+    },
+    {
+      "type": "modified",
+      "path": "services_supported",
+      "old_value": [
+        "Residential",
+        "Ac",
+        "Air Conditioning",
+        "Commercial",
+        "Ventilation",
+        "Heating",
+        "Cooling",
+        "Hvac"
+      ],
+      "new_value": [
+        "Residential",
+        "Ac",
+        "Air Conditioning",
+        "Commercial",
+        "Ventilation",
+        "Heating",
+        "Cooling",
+        "Hvac",
+        "But We Do Make Exceptions For Small Commercial Spac",
+        "Repair",
+        "Maintenance",
+        "Heat Pump",
+        "Installation",
+        "Which Is Mostly True"
+      ],
+      "items_added": [
+        "But We Do Make Exceptions For Small Commercial Spac",
+        "Repair",
+        "Maintenance",
+        "Heat Pump",
+        "Installation",
+        "Which Is Mostly True"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "integration_constraints",
+      "old_value": [
+        "Do not try to book appointments directly - just gather info for callbacks",
+        "Do not quote prices to anyone",
+        "Do not do commercial work - strictly residential"
+      ],
+      "new_value": [
+        "Do not try to book appointments directly - just gather info for callbacks",
+        "Do not quote prices to anyone",
+        "Do not do commercial work - strictly residential",
+        "Do not do commercial, which is mostly true, but we do make exceptions for small commercial spaces under 3,000 square feet",
+        "Do not go into details, just mention it's available",
+        "Do not promises same-day service"
+      ],
+      "items_added": [
+        "Do not do commercial, which is mostly true, but we do make exceptions for small commercial spaces under 3,000 square feet",
+        "Do not go into details, just mention it's available",
+        "Do not promises same-day service"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "emergency_routing_rules.contacts",
+      "old_value": [],
+      "new_value": [
+        {
+          "type": "primary",
+          "number": "312-555-0201",
+          "name": "On-Call Technician"
+        }
+      ],
+      "items_added": [
+        {
+          "type": "primary",
+          "number": "312-555-0201",
+          "name": "On-Call Technician"
+        }
+      ],
+      "items_removed": []
+    }
+  ],
+  "summary": {
+    "total_changes": 6,
+    "added": 2,
+    "modified": 4,
+    "removed": 0
+  }
+}

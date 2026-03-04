@@ -1,0 +1,54 @@
+DEMO CALL TRANSCRIPT - Reliable Home Services
+
+Date: 2026-02-19
+Duration: 25 minutes
+Participants: Clara Sales Rep (SR), Dave Thompson - General Manager (DT)
+
+---
+
+SR: Dave, appreciate you taking this call. Tell me about Reliable Home Services.
+
+DT: Happy to. We're Reliable Home Services, been around for 20 years now. We're a full-service home contractor in the Atlanta area. HVAC, plumbing, electrical - the works.
+
+SR: A lot of services then!
+
+DT: Yeah, we're kind of a one-stop shop. Customers like that they can call one number for any home repair need.
+
+SR: What are your hours?
+
+DT: Office is open 8 AM to 6 PM Eastern, Monday through Friday. Saturdays 9 to 3. Closed Sundays.
+
+SR: Address?
+
+DT: 3456 Peachtree Road NE, Atlanta, GA 30326.
+
+SR: For the AI agent, how should different service types be handled?
+
+DT: Good question. For HVAC emergencies - no heat or AC - and for plumbing emergencies - major leaks, no hot water, sewer backups - those go to our emergency line. Electrical emergencies too - sparking, burning smells, power outages in part of the house.
+
+SR: That's comprehensive. What's the emergency protocol?
+
+DT: Try the emergency line at 404-555-0288. Let it ring for 40 seconds. If no answer, get all their details - name, number, address, which service they need (HVAC, plumbing, or electrical), and what's happening. We'll callback within 20 minutes.
+
+SR: After-hours non-emergencies?
+
+DT: Standard callback next business day. Get their name, number, and general idea of what they need help with.
+
+SR: Systems?
+
+DT: We use ServiceTitan. Don't integrate with it. Just collect info and we'll create the jobs.
+
+SR: Any special instructions?
+
+DT: Yeah - we don't do new construction or major renovations. Service and repair only. Also, if someone asks about HVAC installation, we do that but only replacement of existing systems, not new builds.
+
+SR: Pricing questions?
+
+DT: Don't quote prices. We'll provide estimates after assessing the situation. Just tell them we offer free diagnostic visits for HVAC issues.
+
+SR: Perfect. This will help us build a great agent for you.
+
+DT: Excellent. Can't wait to try it out.
+
+---
+END OF TRANSCRIPT

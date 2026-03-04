@@ -1,0 +1,157 @@
+{
+  "account_id": "acc_reliableho_44f660",
+  "changelog_generated": "2026-03-04T18:56:58.501200Z",
+  "versions": {
+    "v1": {
+      "timestamp": "2026-03-04T18:56:58.068516Z",
+      "source": "demo_call"
+    },
+    "v2": {
+      "timestamp": "2026-03-04T18:56:58.501079Z",
+      "source": "onboarding"
+    }
+  },
+  "changes": [
+    {
+      "type": "modified",
+      "path": "questions_or_unknowns",
+      "old_value": [
+        "Office address not provided",
+        "Emergency contact numbers not provided"
+      ],
+      "new_value": [
+        "Office address not provided",
+        "Emergency contact numbers not provided",
+        "Business hours start time not specified"
+      ],
+      "items_added": [
+        "Business hours start time not specified"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "removed",
+      "path": "business_hours.start",
+      "old_value": "8:00 AM"
+    },
+    {
+      "type": "modified",
+      "path": "business_hours.days",
+      "old_value": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "new_value": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "items_added": [
+        "Saturday"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "removed",
+      "path": "business_hours.end",
+      "old_value": "6:00 PM"
+    },
+    {
+      "type": "modified",
+      "path": "services_supported",
+      "old_value": [
+        "Free Diagnostic Visits For Hvac",
+        "Ac",
+        "Hvac",
+        "Repair",
+        "And Repair",
+        "That But Only Replac",
+        "Installation",
+        "Plumbing",
+        "Electrical",
+        "Home Contrac"
+      ],
+      "new_value": [
+        "Free Diagnostic Visits For Hvac",
+        "Ac",
+        "Hvac",
+        "Repair",
+        "And Repair",
+        "That But Only Replac",
+        "Installation",
+        "Plumbing",
+        "Electrical",
+        "Home Contrac",
+        "Maintenance",
+        "Emergency Generator Installation And Service",
+        "They Differ By Service",
+        "All Three Service"
+      ],
+      "items_added": [
+        "Maintenance",
+        "Emergency Generator Installation And Service",
+        "They Differ By Service",
+        "All Three Service"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "integration_constraints",
+      "old_value": [
+        "Do not integrate with it",
+        "Do not do new construction or major renovations",
+        "Do not quote prices"
+      ],
+      "new_value": [
+        "Do not integrate with it",
+        "Do not do new construction or major renovations",
+        "Do not quote prices",
+        "Do not mentions ServiceTitan or any of our internal systems to customers"
+      ],
+      "items_added": [
+        "Do not mentions ServiceTitan or any of our internal systems to customers"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "emergency_definition",
+      "old_value": [
+        "No Heat",
+        "Power Out",
+        "Backup"
+      ],
+      "new_value": [
+        "No Heat",
+        "Power Out",
+        "Backup",
+        "No Ac",
+        "Burst Pipe",
+        "Sewage",
+        "Flooding",
+        "Gas Leak"
+      ],
+      "items_added": [
+        "No Ac",
+        "Burst Pipe",
+        "Sewage",
+        "Flooding",
+        "Gas Leak"
+      ],
+      "items_removed": []
+    }
+  ],
+  "summary": {
+    "total_changes": 7,
+    "added": 0,
+    "modified": 5,
+    "removed": 2
+  }
+}

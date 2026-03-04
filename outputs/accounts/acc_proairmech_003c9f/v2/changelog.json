@@ -1,0 +1,109 @@
+{
+  "account_id": "acc_proairmech_003c9f",
+  "changelog_generated": "2026-03-04T18:56:58.454026Z",
+  "versions": {
+    "v1": {
+      "timestamp": "2026-03-04T18:56:58.029359Z",
+      "source": "demo_call"
+    },
+    "v2": {
+      "timestamp": "2026-03-04T18:56:58.453686Z",
+      "source": "onboarding"
+    }
+  },
+  "changes": [
+    {
+      "type": "modified",
+      "path": "questions_or_unknowns",
+      "old_value": [
+        "Office address not provided"
+      ],
+      "new_value": [
+        "Office address not provided",
+        "Emergency contact numbers not provided"
+      ],
+      "items_added": [
+        "Emergency contact numbers not provided"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "business_hours.start",
+      "old_value": "6:00 AM",
+      "new_value": "7:00 AM"
+    },
+    {
+      "type": "modified",
+      "path": "business_hours.end",
+      "old_value": "4:00 PM",
+      "new_value": "3:00 PM"
+    },
+    {
+      "type": "modified",
+      "path": "services_supported",
+      "old_value": [
+        "Residential",
+        "Ac",
+        "Refrigeration",
+        "Commercial",
+        "Hvac And Refrigeration",
+        "Hvac",
+        "For Our Contrac"
+      ],
+      "new_value": [
+        "Residential",
+        "Ac",
+        "Refrigeration",
+        "Commercial",
+        "Hvac And Refrigeration",
+        "Hvac",
+        "For Our Contrac",
+        "Ing Saturday Emergency Service",
+        "Service Calls",
+        "Ventilation"
+      ],
+      "items_added": [
+        "Ing Saturday Emergency Service",
+        "Service Calls",
+        "Ventilation"
+      ],
+      "items_removed": []
+    },
+    {
+      "type": "modified",
+      "path": "integration_constraints",
+      "old_value": [
+        "Do not interact with it directly",
+        "Do not create new jobs in ServiceTrade for sprinkler systems",
+        "Do not handle fire suppression, that's a different contractor",
+        "Do not quote that",
+        "Never create sprinkler jobs in ServiceTrade"
+      ],
+      "new_value": [
+        "Do not interact with it directly",
+        "Do not create new jobs in ServiceTrade for sprinkler systems",
+        "Do not handle fire suppression, that's a different contractor",
+        "Do not quote that",
+        "Never create sprinkler jobs in ServiceTrade",
+        "Do not create ANY jobs in ServiceTrade directly",
+        "Do not mention it to callers",
+        "Do not create sprinkler jobs in ServiceTrade",
+        "Do not mention ServiceTrade to the customer"
+      ],
+      "items_added": [
+        "Do not create ANY jobs in ServiceTrade directly",
+        "Do not mention it to callers",
+        "Do not create sprinkler jobs in ServiceTrade",
+        "Do not mention ServiceTrade to the customer"
+      ],
+      "items_removed": []
+    }
+  ],
+  "summary": {
+    "total_changes": 5,
+    "added": 0,
+    "modified": 5,
+    "removed": 0
+  }
+}

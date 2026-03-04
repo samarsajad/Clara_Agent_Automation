@@ -1,0 +1,75 @@
+{
+  "account_id": "acc_reliableho_44f660",
+  "company_name": "Reliable Home Services",
+  "extraction_timestamp": "2026-03-04T18:56:58.501079Z",
+  "source_hash": "44f6600d6dd0ab167d83e88796f8d185",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": null,
+    "end": null,
+    "timezone": "EST"
+  },
+  "office_address": null,
+  "services_supported": [
+    "Free Diagnostic Visits For Hvac",
+    "Ac",
+    "Hvac",
+    "Repair",
+    "And Repair",
+    "That But Only Replac",
+    "Installation",
+    "Plumbing",
+    "Electrical",
+    "Home Contrac",
+    "Maintenance",
+    "Emergency Generator Installation And Service",
+    "They Differ By Service",
+    "All Three Service"
+  ],
+  "emergency_definition": [
+    "No Heat",
+    "Power Out",
+    "Backup",
+    "No Ac",
+    "Burst Pipe",
+    "Sewage",
+    "Flooding",
+    "Gas Leak"
+  ],
+  "emergency_routing_rules": {
+    "contacts": [],
+    "order": "sequential",
+    "fallback": "voicemail_with_callback"
+  },
+  "non_emergency_routing_rules": {
+    "action": "schedule_callback",
+    "message": "I'll make sure someone from our team calls you back during business hours."
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "failure_message": "I apologize, but I'm unable to reach anyone at the moment. Let me take your information and ensure someone calls you back as soon as possible.",
+    "transfer_to": []
+  },
+  "integration_constraints": [
+    "Do not integrate with it",
+    "Do not do new construction or major renovations",
+    "Do not quote prices",
+    "Do not mentions ServiceTitan or any of our internal systems to customers"
+  ],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Office address not provided",
+    "Emergency contact numbers not provided",
+    "Business hours start time not specified"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,54 @@
+DEMO CALL TRANSCRIPT - Comfort Zone Heating & Cooling
+
+Date: 2026-02-16
+Duration: 22 minutes
+Participants: Clara Sales Rep (SR), Sarah Chen - Operations Manager (SC)
+
+---
+
+SR: Hi Sarah, thanks for joining. Tell me about Comfort Zone Heating & Cooling.
+
+SC: Hi! We're Comfort Zone Heating & Cooling LLC. We've been serving the Chicago area for 8 years. Primarily residential HVAC - that's heating, ventilation, and air conditioning.
+
+SR: What's your service area?
+
+SC: We cover Chicago and the surrounding suburbs. About a 30-mile radius from downtown.
+
+SR: And your operating hours?
+
+SC: Monday through Friday, 8 AM to 5 PM Central Time. We're closed on weekends normally.
+
+SR: What's your office location?
+
+SC: 2847 North Clark Street, Chicago, IL 60657.
+
+SR: How do you define emergencies that need immediate attention?
+
+SC: Emergencies for us are no heat when it's below 40 degrees outside, no cooling when it's above 90, any gas smell or carbon monoxide detector going off, and major water leaks from HVAC equipment.
+
+SR: What's the protocol for emergency calls?
+
+SC: We have an on-call technician. Try to reach them, collect the customer's info - name, phone, address, and what's happening. If you can't reach the tech, assure them someone will call back within 20 minutes.
+
+SR: Who's the on-call contact?
+
+SC: It rotates, but they can reach the on-call line at 312-555-0199. Let it ring for up to 45 seconds before giving up.
+
+SR: What about routine calls after hours?
+
+SC: Just take a message and let them know we'll call back during business hours.
+
+SR: Any software systems you use?
+
+SC: We use Housecall Pro for scheduling. The AI shouldn't try to book appointments directly - just gather info for callbacks.
+
+SR: Any other important notes?
+
+SC: Don't quote prices to anyone. And we don't do commercial work - strictly residential. If a business calls, politely let them know we specialize in residential only.
+
+SR: Perfect, Sarah. This is exactly what we need to set up your agent.
+
+SC: Great, looking forward to seeing it!
+
+---
+END OF TRANSCRIPT

@@ -1,0 +1,83 @@
+{
+  "batch_id": "batch_20260304_185657",
+  "started_at": "2026-03-04T18:56:57.982118Z",
+  "input_directory": "data\\demo_calls",
+  "total_files": 5,
+  "results": [
+    {
+      "status": "success",
+      "input_file": "data\\demo_calls\\01_summit_hvac_demo.txt",
+      "started_at": "2026-03-04T18:56:57.982910Z",
+      "errors": [],
+      "account_id": "acc_summithvac_2e344a",
+      "memo_path": "outputs\\accounts\\acc_summithvac_2e344a\\v1\\account_memo.json",
+      "config_path": "outputs\\accounts\\acc_summithvac_2e344a\\v1\\agent_config.json",
+      "prompt_path": "outputs\\accounts\\acc_summithvac_2e344a\\v1\\system_prompt.md",
+      "import_spec_path": "outputs\\accounts\\acc_summithvac_2e344a\\v1\\retell_import_spec.json",
+      "task_id": "task_acc_summithvac_2e344a_agent_setup_36",
+      "version": "v1",
+      "completed_at": "2026-03-04T18:56:58.004498Z"
+    },
+    {
+      "status": "success",
+      "input_file": "data\\demo_calls\\02_comfort_zone_demo.txt",
+      "started_at": "2026-03-04T18:56:58.005328Z",
+      "errors": [],
+      "account_id": "acc_comfortzon_69f605",
+      "memo_path": "outputs\\accounts\\acc_comfortzon_69f605\\v1\\account_memo.json",
+      "config_path": "outputs\\accounts\\acc_comfortzon_69f605\\v1\\agent_config.json",
+      "prompt_path": "outputs\\accounts\\acc_comfortzon_69f605\\v1\\system_prompt.md",
+      "import_spec_path": "outputs\\accounts\\acc_comfortzon_69f605\\v1\\retell_import_spec.json",
+      "task_id": "task_acc_comfortzon_69f605_agent_setup_37",
+      "version": "v1",
+      "completed_at": "2026-03-04T18:56:58.025246Z"
+    },
+    {
+      "status": "success",
+      "input_file": "data\\demo_calls\\03_proair_mechanical_demo.txt",
+      "started_at": "2026-03-04T18:56:58.025961Z",
+      "errors": [],
+      "account_id": "acc_proairmech_003c9f",
+      "memo_path": "outputs\\accounts\\acc_proairmech_003c9f\\v1\\account_memo.json",
+      "config_path": "outputs\\accounts\\acc_proairmech_003c9f\\v1\\agent_config.json",
+      "prompt_path": "outputs\\accounts\\acc_proairmech_003c9f\\v1\\system_prompt.md",
+      "import_spec_path": "outputs\\accounts\\acc_proairmech_003c9f\\v1\\retell_import_spec.json",
+      "task_id": "task_acc_proairmech_003c9f_agent_setup_38",
+      "version": "v1",
+      "completed_at": "2026-03-04T18:56:58.045306Z"
+    },
+    {
+      "status": "success",
+      "input_file": "data\\demo_calls\\04_arctic_breeze_demo.txt",
+      "started_at": "2026-03-04T18:56:58.046831Z",
+      "errors": [],
+      "account_id": "acc_arcticbree_7d387a",
+      "memo_path": "outputs\\accounts\\acc_arcticbree_7d387a\\v1\\account_memo.json",
+      "config_path": "outputs\\accounts\\acc_arcticbree_7d387a\\v1\\agent_config.json",
+      "prompt_path": "outputs\\accounts\\acc_arcticbree_7d387a\\v1\\system_prompt.md",
+      "import_spec_path": "outputs\\accounts\\acc_arcticbree_7d387a\\v1\\retell_import_spec.json",
+      "task_id": "task_acc_arcticbree_7d387a_agent_setup_39",
+      "version": "v1",
+      "completed_at": "2026-03-04T18:56:58.065898Z"
+    },
+    {
+      "status": "success",
+      "input_file": "data\\demo_calls\\05_reliable_home_demo.txt",
+      "started_at": "2026-03-04T18:56:58.066720Z",
+      "errors": [],
+      "account_id": "acc_reliableho_44f660",
+      "memo_path": "outputs\\accounts\\acc_reliableho_44f660\\v1\\account_memo.json",
+      "config_path": "outputs\\accounts\\acc_reliableho_44f660\\v1\\agent_config.json",
+      "prompt_path": "outputs\\accounts\\acc_reliableho_44f660\\v1\\system_prompt.md",
+      "import_spec_path": "outputs\\accounts\\acc_reliableho_44f660\\v1\\retell_import_spec.json",
+      "task_id": "task_acc_reliableho_44f660_agent_setup_40",
+      "version": "v1",
+      "completed_at": "2026-03-04T18:56:58.082396Z"
+    }
+  ],
+  "summary": {
+    "success": 5,
+    "errors": 0
+  },
+  "completed_at": "2026-03-04T18:56:58.082652Z"
+}
