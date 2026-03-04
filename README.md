@@ -478,16 +478,4 @@ clara-ai-assignment/
 
 ---
 
-## License
 
-MIT License - See LICENSE file for details.
-
----
-
-## Author
-
-Clara AI Assignment Submission
-
----
-
-*Built with ❤️ and zero dollars spent.*
